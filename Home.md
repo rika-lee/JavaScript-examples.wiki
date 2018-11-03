@@ -1,1 +1,4 @@
-Welcome to the JavaScript-examples wiki!
+공부하며 정리하고 싶은 내용들
+
+* 변수명
+* 연산자
